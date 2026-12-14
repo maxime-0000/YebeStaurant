@@ -79,9 +79,9 @@
 
     <h2>Références et validation</h2>
     <p>
-        Les mentions ci-dessus décrivent l’organisation connue du projet. Les
-        l’identité de l’éditeur, le responsable de publication, les coordonnées
-        de publication et la date de retrait doivent être confirmés par
+        Les mentions ci-dessus décrivent l’organisation connue du projet.
+        L’identité de l’éditeur, le responsable de publication et les coordonnées
+        de publication doivent être confirmés par
         l’établissement avant de présenter cette page comme complète.
     </p>
     <p class="source">
