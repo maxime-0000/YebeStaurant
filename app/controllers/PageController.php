@@ -22,7 +22,14 @@ final class PageController extends Controller
 
         if ($page === null) {
             header('HTTP/1.1 404 Not Found');
-            $this->view('errors/404', ['page' => ['title' => 'Page introuvable']]);
+            $this->view('errors/404', [
+                'page' => [
+                    'slug' => '404',
+                    'file' => '404.html',
+                    'title' => 'Page introuvable | Le Colzotto des Champs',
+                    'description' => 'La page demandée n’existe pas ou a été déplacée.',
+                ],
+            ]);
             return;
         }
 

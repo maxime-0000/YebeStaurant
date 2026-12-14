@@ -31,6 +31,9 @@ $pageUrl = static function (array $item) use ($staticBuild): string {
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="<?= $escape($pageMeta['description']) ?>">
+    <?php if ($pageMeta['slug'] === '404'): ?>
+        <meta name="robots" content="noindex">
+    <?php endif; ?>
     <link rel="canonical" href="<?= $escape($canonicalUrl) ?>">
     <meta property="og:type" content="website">
     <meta property="og:title" content="<?= $escape($pageMeta['title']) ?>">

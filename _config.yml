@@ -1,0 +1,8 @@
+exclude:
+  - app
+  - build.php
+  - docs
+  - public
+  - suivi
+  - README.md
+  - agent.md

@@ -10,7 +10,7 @@ Le projet utilise un MVC PHP pour organiser les pages, puis génère une version
 - `app/views/layouts/` contient le gabarit commun.
 - `app/views/pages/` contient le contenu de chaque page.
 - `public/index.php` est le point d’entrée pour le rendu local en PHP.
-- `build.php` utilise le MVC pour fabriquer les fichiers publiables dans `docs/`.
+- `build.php` utilise le MVC pour fabriquer les fichiers HTML publiables à la racine et dans `docs/`.
 
 ## Générer la version GitHub Pages
 
@@ -20,11 +20,11 @@ Le projet utilise un MVC PHP pour organiser les pages, puis génère une version
 php build.php
 ```
 
-Le site statique complet est produit dans `docs/`, avec les six pages, les styles, `robots.txt`, `sitemap.xml` et une page 404.
+Le site statique complet est généré aux deux emplacements : à la racine du dépôt et dans `docs/`. Chaque version contient les pages HTML, les styles, `robots.txt`, `sitemap.xml`, le domaine personnalisé et une page 404.
 
 ## Publier
 
-Dans les paramètres GitHub du dépôt, ouvrir **Settings → Pages**, choisir la branche principale et le dossier `/docs`. Le domaine prévu est `https://yebestaurant.online/` ; `build.php` dépose aussi le fichier `CNAME` dans `docs/`.
+Dans les paramètres GitHub du dépôt, ouvrir **Settings → Pages** et choisir la branche principale. Le générateur prépare à la fois la racine et `/docs`, afin de fonctionner avec l’une ou l’autre source de publication. Le domaine prévu est `https://yebestaurant.online/` ; le fichier `CNAME` est généré aux deux emplacements. Le fichier `_config.yml` exclut les sources PHP de la version publiée depuis la racine.
 
 ## Faire découvrir le site à Google
 
