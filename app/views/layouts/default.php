@@ -57,6 +57,28 @@ $pageUrl = static function (array $item) use ($staticBuild): string {
         ];
         ?>
         <script type="application/ld+json"><?= json_encode($websiteData, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT) ?></script>
+    <?php elseif ($pageMeta['slug'] !== '404'): ?>
+        <?php
+        $breadcrumbData = [
+            '@context' => 'https://schema.org',
+            '@type' => 'BreadcrumbList',
+            'itemListElement' => [
+                [
+                    '@type' => 'ListItem',
+                    'position' => 1,
+                    'name' => 'Accueil',
+                    'item' => $siteUrl . '/',
+                ],
+                [
+                    '@type' => 'ListItem',
+                    'position' => 2,
+                    'name' => $pageMeta['heading'],
+                    'item' => $canonicalUrl,
+                ],
+            ],
+        ];
+        ?>
+        <script type="application/ld+json"><?= json_encode($breadcrumbData, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT) ?></script>
     <?php endif; ?>
 </head>
 <body>
@@ -84,6 +106,14 @@ $pageUrl = static function (array $item) use ($staticBuild): string {
     </header>
 
     <main id="contenu">
+        <?php if ($pageMeta['slug'] !== 'home' && $pageMeta['slug'] !== '404'): ?>
+            <nav class="breadcrumbs" aria-label="Fil d’Ariane">
+                <ol>
+                    <li><a href="<?= $pageUrl($config['pages']['home']) ?>">Accueil</a></li>
+                    <li aria-current="page"><?= $escape($pageMeta['heading']) ?></li>
+                </ol>
+            </nav>
+        <?php endif; ?>
         <?php $content(); ?>
     </main>
 

@@ -111,6 +111,11 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--violet-bright);
 .transparency { margin: 18px 0 0; color: #D2CBE7; font-size: 10px; }
 
 .page-hero { padding: 90px max(11vw, 28px) 75px; background: radial-gradient(ellipse at 95% 5%, #E6DDFF, transparent 36%), var(--lavender); }
+.breadcrumbs { padding: 15px max(11vw, 28px) 0; background: var(--lavender); color: var(--muted); font-size: 11px; }
+.breadcrumbs ol { display: flex; flex-wrap: wrap; gap: 9px; margin: 0; padding: 0; list-style: none; }
+.breadcrumbs li + li::before { margin-right: 9px; color: var(--violet-bright); content: '/'; }
+.breadcrumbs a { color: var(--violet); text-decoration: none; }
+.breadcrumbs a:hover { text-decoration: underline; }
 .page-hero h1 { max-width: 920px; }
 .page-hero .lead { max-width: 690px; color: #514B72; }
 .page-hero p:not(.eyebrow):not(.lead) { max-width: 700px; color: var(--muted); }
@@ -183,4 +188,5 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--violet-bright);
   .ingredients { columns: 1; }
   .recipe-meta { flex-wrap: wrap; gap: 16px; }
   .page-hero { padding: 65px 24px 55px; }
+  .breadcrumbs { padding-inline: 24px; }
 }

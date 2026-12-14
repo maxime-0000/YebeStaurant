@@ -55,8 +55,15 @@
 
     <h2>De l’idée à la recette</h2>
     <p>
-        La page recette transforme cette idée en étapes de cuisine indicatives.
-        Les durées sont des estimations adaptées à la préparation imaginée.
+        Dans la recette proposée, le poireau et l’échalote sont d’abord revenus,
+        puis le riz cuit progressivement avec du bouillon chaud. Les petits pois
+        rejoignent la sauteuse en fin de cuisson ; la crème, le persil et les
+        graines de colza alimentaires toastées terminent l’assiette.
+    </p>
+    <p>
+        Cette version est prévue pour quatre portions, avec environ 15 minutes
+        de préparation et 25 minutes de cuisson estimées. Les quantités et les
+        durées sont celles de la recette imaginée pour le projet.
     </p>
     <p>
         <a class="arrow-link" href="?page=recette-colzotto">
