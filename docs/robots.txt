@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://maxime-0000.github.io/YebeStaurant/sitemap.xml
+Sitemap: https://yebestaurant.online/sitemap.xml

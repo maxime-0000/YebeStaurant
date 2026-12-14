@@ -3,7 +3,7 @@ declare(strict_types=1);
 
 return [
     'site_name' => 'Le Colzotto des Champs',
-    'site_url' => 'https://maxime-0000.github.io/YebeStaurant',
+    'site_url' => 'https://yebestaurant.online',
     'pages' => [
         'home' => [
             'slug' => 'home',

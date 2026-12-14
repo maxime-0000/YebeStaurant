@@ -24,13 +24,13 @@ Le site statique complet est produit dans `docs/`, avec les six pages, les style
 
 ## Publier
 
-Dans les paramètres GitHub du dépôt, ouvrir **Settings → Pages**, choisir la branche principale et le dossier `/docs`. L’adresse prévue pour ce dépôt est `https://maxime-0000.github.io/YebeStaurant/`.
+Dans les paramètres GitHub du dépôt, ouvrir **Settings → Pages**, choisir la branche principale et le dossier `/docs`. Le domaine prévu est `https://yebestaurant.online/` ; `build.php` dépose aussi le fichier `CNAME` dans `docs/`.
 
 ## Faire découvrir le site à Google
 
 1. Publier le site et confirmer que l’URL publique fonctionne en HTTPS.
-2. Ajouter cette URL comme propriété URL-prefix dans Google Search Console, puis valider la propriété avec la méthode fournie par Google.
-3. Envoyer `https://maxime-0000.github.io/YebeStaurant/sitemap.xml` dans la rubrique **Sitemaps**.
+2. Ajouter `https://yebestaurant.online/` comme propriété URL-prefix dans Google Search Console, puis valider la propriété avec la méthode fournie par Google.
+3. Envoyer `https://yebestaurant.online/sitemap.xml` dans la rubrique **Sitemaps**.
 4. Dans **Inspection de l’URL**, demander l’exploration de la page d’accueil et des pages principales.
 5. Consulter ensuite les rapports d’indexation. Google ne garantit ni l’indexation ni une position donnée après l’envoi d’un sitemap ou d’une demande d’exploration.
 

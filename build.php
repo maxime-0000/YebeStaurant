@@ -44,6 +44,7 @@ if (!copy(__DIR__ . '/public/assets/style.css', $assetDirectory . '/style.css'))
 copy(__DIR__ . '/404.html', $outputDirectory . '/404.html');
 
 $siteUrl = rtrim($config['site_url'], '/');
+$siteHost = parse_url($siteUrl, PHP_URL_HOST);
 $sitemapEntries = [];
 
 foreach ($config['pages'] as $page) {
@@ -61,6 +62,7 @@ file_put_contents(
     $outputDirectory . '/robots.txt',
     "User-agent: *\nAllow: /\n\nSitemap: " . $siteUrl . "/sitemap.xml\n"
 );
+file_put_contents($outputDirectory . '/CNAME', $siteHost . PHP_EOL);
 file_put_contents($outputDirectory . '/.nojekyll', '');
 
 echo 'Génération terminée : les pages statiques sont dans docs/.' . PHP_EOL;
