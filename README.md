@@ -1,20 +1,37 @@
 # Le Colzotto des Champs
 
-Site vitrine statique, compatible avec GitHub Pages. Les pages sont en HTML et la mise en forme partagée est dans `assets/style.css`. Le menu mobile utilise l’élément HTML `<details>` : aucun PHP ni JavaScript n’est requis.
+Le projet utilise un MVC PHP pour organiser les pages, puis génère une version HTML/CSS statique pour GitHub Pages. PHP sert seulement à la génération ; le site hébergé ne dépend pas de PHP ni de JavaScript.
 
-## Pages
+## Architecture
 
-- `index.html` — accueil
-- `restaurant.html` — concept du restaurant fictif
-- `colzotto.html` — présentation du plat imaginaire
-- `recette-colzotto.html` — recette pédagogique
-- `beauce-et-inspirations.html` — inspirations réelles, avec sources
-- `mentions-legales.html` — mentions légales à compléter après validation
+- `app/config/config.php` regroupe les URL, titres et descriptions de chaque page.
+- `app/models/PageModel.php` lit les données du site.
+- `app/controllers/PageController.php` choisit la page et sa vue.
+- `app/views/layouts/` contient le gabarit commun.
+- `app/views/pages/` contient le contenu de chaque page.
+- `public/index.php` est le point d’entrée pour le rendu local en PHP.
+- `build.php` utilise le MVC pour fabriquer les fichiers publiables dans `docs/`.
 
-## Publication sur GitHub Pages
+## Générer la version GitHub Pages
 
-Le dépôt est `maxime-0000/YebeStaurant`. Dans GitHub, ouvrir **Settings → Pages**, choisir le déploiement depuis la branche principale et le dossier `/ (root)`. Les liens locaux sont relatifs, donc ils fonctionnent à la racine comme dans le sous-dossier du projet.
+À la racine du dépôt, exécuter :
 
-Après activation, vérifier la configuration dans `robots.txt` et `sitemap.xml` avec l’URL publique exacte. Compléter également les champs entre crochets des mentions légales avant publication.
+```powershell
+php build.php
+```
 
-Le contenu est un projet pédagogique : aucun restaurant réel, service commercial, commande ou réservation n’existe.
+Le site statique complet est produit dans `docs/`, avec les six pages, les styles, `robots.txt`, `sitemap.xml` et une page 404.
+
+## Publier
+
+Dans les paramètres GitHub du dépôt, ouvrir **Settings → Pages**, choisir la branche principale et le dossier `/docs`. L’adresse prévue pour ce dépôt est `https://maxime-0000.github.io/YebeStaurant/`.
+
+## Faire découvrir le site à Google
+
+1. Publier le site et confirmer que l’URL publique fonctionne en HTTPS.
+2. Ajouter cette URL comme propriété URL-prefix dans Google Search Console, puis valider la propriété avec la méthode fournie par Google.
+3. Envoyer `https://maxime-0000.github.io/YebeStaurant/sitemap.xml` dans la rubrique **Sitemaps**.
+4. Dans **Inspection de l’URL**, demander l’exploration de la page d’accueil et des pages principales.
+5. Consulter ensuite les rapports d’indexation. Google ne garantit ni l’indexation ni une position donnée après l’envoi d’un sitemap ou d’une demande d’exploration.
+
+Les contenus différencient explicitement l’invention culinaire des informations réelles sur la Beauce. Les champs entre crochets des mentions légales restent à compléter après validation de l’enseignant.

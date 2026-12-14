@@ -1,27 +1,4 @@
-<!doctype html>
-<html lang="fr">
-<head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Mentions légales et informations pédagogiques du site fictif Le Colzotto des Champs. Les informations à valider restent clairement signalées.">
-    <link rel="canonical" href="https://maxime-0000.github.io/YebeStaurant/mentions-legales.html">
-    <title>Mentions légales | Le Colzotto des Champs</title>
-    <link rel="stylesheet" href="./assets/style.css">
-</head>
-<body>
-    <a class="skip" href="#contenu">Aller au contenu</a>
-    <header class="site-header">
-        <a class="brand" href="./"><span class="brand-mark">✳</span><span>Le Colzotto <small>des Champs</small></span></a>
-        <details class="nav-menu">
-            <summary>Menu</summary>
-            <nav class="nav-links" aria-label="Navigation principale">
-                <a href="./">Accueil</a><a href="./restaurant.html">Le restaurant</a>
-                <a href="./colzotto.html">Le colzotto</a><a href="./recette-colzotto.html">La recette</a>
-                <a href="./beauce-et-inspirations.html">Beauce & inspirations</a>
-            </nav>
-        </details>
-    </header>
-    <main id="contenu">
+
         <section class="page-hero">
             <p class="eyebrow">Informations</p>
             <h1>Mentions légales</h1>
@@ -48,17 +25,6 @@
             <h2>Fin du projet</h2>
             <p>Ce site sera supprimé au plus tard le <strong>[date fixée par l’enseignant]</strong>, avant la fin de l’année scolaire. Les résultats des moteurs de recherche et les copies conservées par des services tiers peuvent subsister temporairement après sa suppression.</p>
             <div class="legal-placeholder"><strong>Avant toute mise en ligne, confirmer :</strong> identité de l’éditeur, établissement, année scolaire, responsable de publication, hébergeur et date de suppression.</div>
-            <p>Dernière mise à jour : 9 novembre 2026.</p>
+            <p>Dernière mise à jour : 14 décembre 2026.</p>
         </article>
-    </main>
-    <footer class="footer">
-        <div class="footer-top">
-            <a class="brand brand-footer" href="./"><span class="brand-mark">✳</span><span>Le Colzotto <small>des Champs</small></span></a>
-            <p>Un projet pédagogique inspiré<br>par les paysages de Beauce.</p>
-            <nav aria-label="Liens de pied de page"><a href="./colzotto.html">Le plat</a><a href="./recette-colzotto.html">La recette</a><a href="./beauce-et-inspirations.html">Les inspirations</a><a href="./mentions-legales.html">Mentions légales</a></nav>
-        </div>
-        <div class="footer-bottom"><span>© Projet pédagogique · 2026</span><span>Restaurant fictif · Aucun service commercial</span></div>
-        <p class="transparency">Site fictif réalisé dans un cadre pédagogique. Le restaurant et le colzotto des champs sont des créations imaginaires.</p>
-    </footer>
-</body>
-</html>
+    
