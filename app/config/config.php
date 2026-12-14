@@ -48,8 +48,8 @@ return [
         'mentions-legales' => [
             'slug' => 'mentions-legales',
             'file' => 'mentions-legales.html',
-            'title' => 'Mentions légales | Le Colzotto des Champs',
-            'description' => 'Mentions légales et informations pédagogiques du site fictif Le Colzotto des Champs.',
+            'title' => 'Mentions légales et confidentialité | Le Colzotto des Champs',
+            'description' => 'Informations sur le projet pédagogique fictif, son hébergement GitHub Pages et les données techniques traitées lors de la visite.',
             'heading' => 'Mentions légales',
             'eyebrow' => 'Informations obligatoires',
         ],

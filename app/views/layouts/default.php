@@ -31,16 +31,33 @@ $pageUrl = static function (array $item) use ($staticBuild): string {
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="<?= $escape($pageMeta['description']) ?>">
+    <meta name="theme-color" content="#1E1B4B">
     <?php if ($pageMeta['slug'] === '404'): ?>
         <meta name="robots" content="noindex">
     <?php endif; ?>
     <link rel="canonical" href="<?= $escape($canonicalUrl) ?>">
     <meta property="og:type" content="website">
+    <meta property="og:site_name" content="<?= $escape($config['site_name']) ?>">
+    <meta property="og:locale" content="fr_FR">
     <meta property="og:title" content="<?= $escape($pageMeta['title']) ?>">
     <meta property="og:description" content="<?= $escape($pageMeta['description']) ?>">
     <meta property="og:url" content="<?= $escape($canonicalUrl) ?>">
+    <meta name="twitter:card" content="summary">
     <title><?= $escape($pageMeta['title']) ?></title>
     <link rel="stylesheet" href="<?= $escape($stylesheet) ?>">
+    <?php if ($pageMeta['slug'] === 'home'): ?>
+        <?php
+        $websiteData = [
+            '@context' => 'https://schema.org',
+            '@type' => 'WebSite',
+            'name' => $config['site_name'],
+            'url' => $siteUrl . '/',
+            'inLanguage' => 'fr-FR',
+            'description' => $config['pages']['home']['description'],
+        ];
+        ?>
+        <script type="application/ld+json"><?= json_encode($websiteData, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT) ?></script>
+    <?php endif; ?>
 </head>
 <body>
     <a class="skip" href="#contenu">Aller au contenu</a>
@@ -82,6 +99,7 @@ $pageUrl = static function (array $item) use ($staticBuild): string {
                 <a href="<?= $pageUrl($config['pages']['recette-colzotto']) ?>">La recette</a>
                 <a href="<?= $pageUrl($config['pages']['beauce-et-inspirations']) ?>">Les inspirations</a>
                 <a href="<?= $pageUrl($config['pages']['mentions-legales']) ?>">Mentions légales</a>
+                <a href="<?= $pageUrl($config['pages']['mentions-legales']) ?>#donnees">Données et confidentialité</a>
             </nav>
         </div>
 
