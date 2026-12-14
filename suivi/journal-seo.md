@@ -5,8 +5,7 @@ Les effets de référencement ne sont pas mesurés dans l’environnement de dé
 | Date | Problème ou hypothèse | Action réalisée | Effet attendu | Résultat observé |
 |---|---|---|---|---|
 | 9 novembre 2026 | Le projet démarre sans pages ni architecture de contenu. | Création de six pages distinctes, titres et métadescriptions uniques, maillage interne et contenus originaux. | Répondre aux intentions de recherche autour du colzotto et faciliter la navigation. | À mesurer après publication. |
-| À compléter | À compléter | À compléter | À compléter | À compléter |
-| À compléter | À compléter | À compléter | À compléter | À compléter |
+| 14 décembre 2026 | Réponses courtes absentes sur le plat et liens aux faits sur la Beauce peu visibles dans le contenu. | Ajout d’une FAQ visible sur la page du colzotto, de liens internes vers des sources institutionnelles sur la page Beauce, et suppression de la police chargée depuis un service externe. Génération HTML/CSS statique pour GitHub Pages. | Clarifier les requêtes de définition, améliorer la découverte des pages et réduire les dépendances externes. | Génération locale réussie à la racine et dans `docs/`. L’accès à Search Console renvoie à la connexion ; aucune propriété ni donnée d’indexation vérifiée. Publication des changements à confirmer. |
 
 ## Relevés à effectuer
 

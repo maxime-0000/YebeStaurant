@@ -1,5 +1,7 @@
 # Le Colzotto des Champs
 
+**Site publié :** [yebestaurant.online](https://yebestaurant.online/)
+
 Le projet utilise un MVC PHP pour organiser les pages, puis génère une version HTML/CSS statique pour GitHub Pages. PHP sert seulement à la génération ; le site hébergé ne dépend pas de PHP ni de JavaScript.
 
 ## Architecture
@@ -35,3 +37,5 @@ Dans les paramètres GitHub du dépôt, ouvrir **Settings → Pages** et choisir
 5. Consulter ensuite les rapports d’indexation. Google ne garantit ni l’indexation ni une position donnée après l’envoi d’un sitemap ou d’une demande d’exploration.
 
 Les contenus différencient explicitement l’invention culinaire des informations réelles sur la Beauce. Les champs entre crochets des mentions légales restent à compléter après validation de l’enseignant.
+
+La propriété Search Console n’a pas encore été vérifiée depuis ce projet. Une fois la propriété validée par l’éditeur, envoyer le sitemap et surveiller les rapports d’indexation et les requêtes réellement affichées.
