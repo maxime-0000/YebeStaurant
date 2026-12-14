@@ -80,6 +80,50 @@ $pageUrl = static function (array $item) use ($staticBuild): string {
         ?>
         <script type="application/ld+json"><?= json_encode($breadcrumbData, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT) ?></script>
     <?php endif; ?>
+    <?php if ($pageMeta['slug'] === 'recette-colzotto'): ?>
+        <?php
+        $recipeData = [
+            '@context' => 'https://schema.org',
+            '@type' => 'Recipe',
+            'name' => 'Recette fictive du colzotto des champs',
+            'description' => $pageMeta['description'],
+            'url' => $canonicalUrl,
+            'mainEntityOfPage' => $canonicalUrl,
+            'image' => [
+                '@type' => 'ImageObject',
+                'url' => $siteUrl . '/assets/colzotto-illustration.svg',
+                'width' => 1200,
+                'height' => 900,
+                'caption' => 'Illustration vectorielle du colzotto imaginé, et non photographie du plat.',
+            ],
+            'inLanguage' => 'fr-FR',
+            'prepTime' => 'PT15M',
+            'cookTime' => 'PT25M',
+            'totalTime' => 'PT40M',
+            'recipeYield' => '4 portions',
+            'recipeIngredient' => [
+                '300 g de riz rond',
+                '1,1 l de bouillon de légumes chaud',
+                '1 poireau moyen, émincé',
+                '120 g de petits pois',
+                '1 échalote, finement hachée',
+                '2 cuillères à soupe d’huile d’olive',
+                '40 g de crème fraîche',
+                '2 cuillères à soupe de graines de colza alimentaires',
+                'Persil frais, sel et poivre',
+            ],
+            'recipeInstructions' => [
+                ['@type' => 'HowToStep', 'text' => 'Faites chauffer le bouillon et gardez-le chaud à feu doux.'],
+                ['@type' => 'HowToStep', 'text' => 'Dans une sauteuse, faites revenir l’échalote et le poireau avec l’huile pendant environ 5 minutes.'],
+                ['@type' => 'HowToStep', 'text' => 'Ajoutez le riz et remuez une minute pour enrober les grains.'],
+                ['@type' => 'HowToStep', 'text' => 'Versez le bouillon chaud louche après louche, en remuant. Attendez qu’il soit absorbé avant d’en ajouter. Comptez environ 18 minutes et goûtez pour vérifier la cuisson.'],
+                ['@type' => 'HowToStep', 'text' => 'Ajoutez les petits pois pour les 5 dernières minutes. Hors du feu, incorporez la crème, puis salez et poivrez.'],
+                ['@type' => 'HowToStep', 'text' => 'Faites dorer brièvement les graines à sec dans une petite poêle et parsemez-en le plat avec le persil.'],
+            ],
+        ];
+        ?>
+        <script type="application/ld+json"><?= json_encode($recipeData, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES | JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT) ?></script>
+    <?php endif; ?>
 </head>
 <body>
     <a class="skip" href="#contenu">Aller au contenu</a>

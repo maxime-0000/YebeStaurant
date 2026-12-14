@@ -53,6 +53,15 @@
         </section>
     </div>
 
+    <h2>Pourquoi le nom « colzotto » ?</h2>
+    <p>
+        Pour ce projet, « colzotto » est un nom inventé qui rapproche les mots
+        « colza » et « risotto ». L’expression « des champs » évoque le paysage
+        qui a inspiré l’univers visuel. Cette explication décrit la création du
+        nom pour le site ; elle ne prétend pas raconter l’origine d’une spécialité
+        régionale.
+    </p>
+
     <h2>De l’idée à la recette</h2>
     <p>
         Dans la recette proposée, le poireau et l’échalote sont d’abord revenus,
@@ -95,6 +104,14 @@
                     La recette proposée combine du riz rond, du bouillon, du poireau,
                     des petits pois, un peu de crème, du persil et des graines de colza
                     alimentaires.
+                </p>
+            </section>
+            <section>
+                <h3>Quelle est l’origine du nom « colzotto » ?</h3>
+                <p>
+                    Le nom a été inventé pour ce projet en rapprochant « colza »
+                    et « risotto ». Il s’agit d’un choix créatif, pas d’une origine
+                    historique ou gastronomique documentée.
                 </p>
             </section>
             <section>

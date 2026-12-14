@@ -72,6 +72,10 @@ foreach ($outputDirectories as $directory) {
         throw new RuntimeException('Impossible de copier la feuille de style.');
     }
 
+    if (!copy(__DIR__ . '/public/assets/colzotto-illustration.svg', $directory . '/assets/colzotto-illustration.svg')) {
+        throw new RuntimeException('Impossible de copier l’illustration du colzotto.');
+    }
+
     file_put_contents($directory . '/404.html', $notFoundPage);
     file_put_contents($directory . '/sitemap.xml', $sitemap);
     file_put_contents($directory . '/robots.txt', $robots);

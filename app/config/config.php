@@ -32,8 +32,8 @@ return [
         'recette-colzotto' => [
             'slug' => 'recette-colzotto',
             'file' => 'recette-colzotto.html',
-            'title' => 'Recette du colzotto des champs | Préparation fictive',
-            'description' => 'La recette pédagogique du colzotto des champs : ingrédients imaginés, préparation pas à pas et conseils de présentation.',
+            'title' => 'Recette du colzotto des champs : ingrédients et étapes',
+            'description' => 'Recette imaginée du colzotto des champs : ingrédients, temps estimés, portions et préparation pas à pas. Création pédagogique, non traditionnelle.',
             'heading' => 'La recette du colzotto',
             'eyebrow' => 'Une préparation imaginée',
         ],

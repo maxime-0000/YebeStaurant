@@ -36,6 +36,8 @@ Dans les paramètres GitHub du dépôt, ouvrir **Settings → Pages** et choisir
 4. Dans **Inspection de l’URL**, demander l’exploration de la page d’accueil et des pages principales.
 5. Consulter ensuite les rapports d’indexation. Google ne garantit ni l’indexation ni une position donnée après l’envoi d’un sitemap ou d’une demande d’exploration.
 
+Google Search Console et Google Analytics sont deux services distincts. Analytics n’a pas besoin d’être configuré pour vérifier la propriété, envoyer le sitemap ou demander l’exploration dans Search Console.
+
 Les contenus différencient explicitement l’invention culinaire des informations réelles sur la Beauce. Les champs entre crochets des mentions légales restent à compléter après validation de l’enseignant.
 
 La page **Mentions légales** présente aussi la confidentialité : le site ne comporte pas de formulaire, de compte, de publicité ni d’outil d’audience. GitHub précise que GitHub Pages journalise l’adresse IP des visiteurs pour des raisons de sécurité ; un lien renvoie vers sa déclaration de confidentialité. L’identité de l’éditeur, le responsable de publication, l’établissement et la date de retrait restent à confirmer par l’enseignant. Ne pas publier les coordonnées personnelles d’un élève mineur sans validation.
