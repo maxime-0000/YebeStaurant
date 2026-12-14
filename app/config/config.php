@@ -24,8 +24,8 @@ return [
         'colzotto' => [
             'slug' => 'colzotto',
             'file' => 'colzotto.html',
-            'title' => 'Le colzotto des champs : définition et ingrédients imaginés',
-            'description' => 'Qu’est-ce que le colzotto des champs ? Découvrez sa composition imaginée et pourquoi ce plat n’est pas une véritable tradition beauceronne.',
+            'title' => 'Le colzotto des champs : définition, recette et ingrédients',
+            'description' => 'Qu’est-ce que le colzotto des champs ? Découvrez ce plat imaginaire, ses ingrédients et sa recette pas à pas, inspirés de la Beauce.',
             'heading' => 'Le colzotto des champs',
             'eyebrow' => 'Le plat en quelques mots',
         ],
